@@ -1,11 +1,9 @@
+# Dependencies
 node_modules/
 
 # Build & test outputs
 dist/
-dist-ssr/
-build/
 coverage/
-*.local
 *.tsbuildinfo
 
 # Runtime persisted data
@@ -28,6 +26,3 @@ pnpm-debug.log*
 .idea/
 .DS_Store
 Thumbs.db
-
-# Local agent runtime hooks
-.github/modernize/
