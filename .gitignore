@@ -1,0 +1,33 @@
+node_modules/
+
+# Build & test outputs
+dist/
+dist-ssr/
+build/
+coverage/
+*.local
+*.tsbuildinfo
+
+# Runtime persisted data
+data/
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local agent runtime hooks
+.github/modernize/

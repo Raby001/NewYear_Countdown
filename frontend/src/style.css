@@ -1,0 +1,47 @@
+:root {
+  --bg-obsidian: #050711;
+  --bg-midnight: #0c1228;
+  --surface-glass: rgba(16, 23, 48, 0.62);
+  --surface-glass-strong: rgba(20, 29, 60, 0.82);
+  --border-subtle: rgba(244, 208, 111, 0.18);
+  --border-glow: rgba(244, 208, 111, 0.45);
+  --gold-primary: #f4d06f;
+  --gold-deep: #d99b26;
+  --ivory: #f8f4ec;
+  --muted: #9aa7c7;
+  --emerald: #4ade80;
+  --rose: #fb7185;
+  --font-display: 'Instrument Serif', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: radial-gradient(circle at 50% 0%, #141c3d 0%, var(--bg-midnight) 42%, var(--bg-obsidian) 100%);
+  color: var(--ivory);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+::selection {
+  background: rgba(244, 208, 111, 0.28);
+  color: var(--ivory);
+}
